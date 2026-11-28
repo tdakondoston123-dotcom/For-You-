@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ain ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    padding: 25px;
+    z-index: 2;
+}
+
+.heart {
+    font-size: 85px;
+    animation: beat 1s infinite;
+    filter: drop-shadow(0 0 20px red);
+}
+
+h1 {
+    color: #ff3155;
+    font-size: 38px;
+    margin: 20px 0;
+    text-shadow: 0 0 20px red;
+}
+
+p {
+    color: #ccc;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+button {
+    margin-top: 30px;
+    padding: 15px 30px;
+    background: #ff3155;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff3155;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+#message {
+    display: none;
+    margin-top: 25px;
+    color: #ff8fa3;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.floating {
+    position: absolute;
+    bottom: -30px;
+    animation: floatUp 7s linear infinite;
